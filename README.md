@@ -1,4 +1,4 @@
-# Multitools and more — Version Archive
+# Multitools and more — Removed Versions Archive
 
 A small, static archive page for older releases of the Minecraft mod Multitools and more. The download cards identify each file's Minecraft version, mod version, and loader.
 
