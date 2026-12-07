@@ -203,12 +203,21 @@
 
     .filename {
       overflow-wrap: anywhere;
-      margin: 23px 0;
+      margin: 23px 0 12px;
       color: #b6bcab;
       font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
       font-size: .76rem;
       line-height: 1.5;
     }
+
+    .version-note {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: .85rem;
+      line-height: 1.45;
+    }
+
+    .version-note strong { color: #e7ca82; }
 
     .download {
       display: flex;
@@ -302,6 +311,7 @@
             <p class="minecraft-version">For Forge</p>
           </div>
           <p class="filename">multitools-1.2.4-forge-1.20.1.jar</p>
+          <p class="version-note"><strong>Known issue:</strong> World generation is broken in this version.</p>
           <a class="download" href="assets/multitools-1.2.4-forge-1.20.1.jar" download>
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             Download JAR
@@ -318,6 +328,7 @@
             <p class="minecraft-version">For NeoForge</p>
           </div>
           <p class="filename">multitools-1.1.0-neoforge-1.21.8.jar</p>
+          <p class="version-note">This mod version is very old and is no longer supported.</p>
           <a class="download" href="assets/multitools-1.1.0-neoforge-1.21.8.jar" download>
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             Download JAR
